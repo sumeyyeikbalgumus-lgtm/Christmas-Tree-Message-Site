@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sümeyye'nin Yılbaşı Ağacı</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=Pacifico&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cozy-sparkles" aria-hidden="true"></div>
+
+    <header class="top-bar">
+        <div class="title-slot">
+            <h1 id="tree-owner-title" class="cute-title">🎄 Sümeyye'nin Yılbaşı Ağacı</h1>
+        </div>
+        <button id="create-new-tree-btn" class="pink-btn create-tree-btn">✨ Kendi Ağacını Oluştur</button>
+    </header>
+
+    <main class="tree-container">
+        <div class="tree-wrapper">
+            <img src="tree.png" alt="Yılbaşı Ağacı" class="tree-image">
+            <div id="ornaments-layer"></div>
+        </div>
+    </main>
+
+    <footer>
+        <button id="open-msg-modal-btn" class="pink-btn glowing-msg-btn">💌 Bana Mesaj Bırak</button>
+    </footer>
+
+    <div id="add-msg-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" data-close="add-msg-modal">&times;</span>
+            <h2>Ağaca Bir Süs Seç</h2>
+
+         L
+            <div class="ornament-selector" id="ornament-options">
+                <img src="noelcatdeco1.png" class="opt selected" data-img="noelcatdeco1_2.png" alt="Noel Kedi">
+                <img src="candycanedeco.png" class="opt" data-img="candycanedeco_2.png" alt="Şeker Baston">
+                <img src="snowflakedeco.png" class="opt" data-img="snowflakedeco.png" alt="Kar Tanesi">
+                <img src="hamsdeco.png" class="opt" data-img="hamsdeco_2.png" alt="Hamster Süsü">
+                <img src="gingerbreaddeco.png" class="opt" data-img="gingerbreaddeco.png" alt="Kurabiye">
+                <img src="balldeco.png" class="opt" data-img="balldeco_3.png" alt="Yılbaşı Topu">
+                <img src="bowdeco.png" class="opt" data-img="bowdeco_3.png" alt="Kurdele Süsü">
+                <img src="catdeco.png" class="opt" data-img="catdeco_2.png" alt="Kedi Süsü">
+                <img src="sheepdeco.png" class="opt" data-img="sheepdeco.png" alt="Koyun Süsü">
+                <img src="cupdeco.png" class="opt" data-img="cupdeco.png" alt="Fincan Süsü">
+                <img src="snowglobedeco.png" class="opt" data-img="snowglobedeco.png" alt="Karküresi Süsü">
+                <img src="snowmandeco.png" class="opt" data-img="snowmandeco.png" alt="Kar Adamı Süsü">
+            </div>
+
+            <input type="text" id="sender-name" placeholder="Adınız" maxlength="20" required>
+            <textarea id="sender-message" placeholder="Yeni yıl mesajınızı buraya yazın (31 Aralık 24:00'te açılacak)..." rows="4" required></textarea>
+
+            <button id="submit-msg-btn" class="pink-btn modal-action-btn">🎀 Hadi Ağacı Süsleyelim!</button>
+        </div>
+    </div>
+
+    <div id="read-msg-modal" class="modal hidden">
+        <div class="modal-content cute-lock-card">
+            <span class="close-btn" data-close="read-msg-modal">&times;</span>
+            <img id="read-icon-img" src="" alt="Süs" class="read-ornament-img">
+            <h3 id="read-sender"></h3>
+
+            <div id="locked-view" class="locked-box hidden">
+                <div class="lock-badge">✨ Yeni Yıl Sürprizi Kilitli ✨</div>
+                <p class="lock-note">Bu mesaj yeni yılın ilk anında, <strong>31 Aralık 24:00'te</strong> tüm güzelliği ile birlikte açılacak 🎄</p>
+                <div id="countdown-display" class="countdown-pill">Hesaplanıyor...</div>
+            </div>
+
+            <div id="unlocked-view" class="hidden">
+                <p id="read-text" class="unlocked-message"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="new-tree-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" data-close="new-tree-modal">&times;</span>
+            <h2>Kendi Ağacını Oluştur</h2>
+            <p>İsmini yaz, sana özel ağaç linkini oluşturalım!</p>
+            <input type="text" id="new-owner-name" placeholder="Senin Adın" required>
+            <button id="generate-tree-btn" class="pink-btn modal-action-btn">🎄 Ağacımı Aç</button>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
